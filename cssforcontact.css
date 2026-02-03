@@ -1,0 +1,61 @@
+
+body{
+  background: radial-gradient(ellipse at top, #0e1b33, #000);
+}
+
+.header3 {
+  color: #d4af37;
+  text-align: center;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+h2,h3{
+  color: #d4af37;
+}
+
+.social-container {
+  list-style: none;
+  padding: 0;
+  margin: 2rem auto;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.social-list {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  color: #cdd6f4;
+  min-width: 200px;
+  text-align: center;
+  transition: all 0.35s ease;
+  backdrop-filter: blur(4px);
+}
+
+
+.social-list a {
+  color: #8ab4f8;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+
+.social-list:hover {
+  background: linear-gradient(to bottom right, rgba(212, 175, 55, 0.3), rgba(10,20,45,0.8));
+  transform: translateY(-6px);
+  box-shadow: 0 0 18px rgba(212, 175, 55, 0.4);
+  border-color: #d4af37;
+}
+
+.social-list:hover a {
+  color: #d4af37;
+}
+ul{
+  list-style: none;
+}
